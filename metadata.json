@@ -1,0 +1,6 @@
+{
+  "name": "ScentIndex — Indian Perfume Price & Offer Tracker",
+  "description": "Compare live perfume prices, decants, full bottles, and active coupon offers across top Indian fragrance stores and custom websites in one place.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
